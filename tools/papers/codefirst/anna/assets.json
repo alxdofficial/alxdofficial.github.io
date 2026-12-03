@@ -1,0 +1,52 @@
+{
+  "assets": [
+    {
+      "kind": "model",
+      "repo_id": "kyutai/pocket-tts-without-voice-cloning",
+      "filename": "languages/english/model.safetensors",
+      "revision": "e7205b6ee50e654a5ea19f0e9df2b0813b05e921",
+      "size_bytes": 219029196,
+      "sha256": "916ccd2686e9311cb40054893a3c4284393d658825ffc714a276f3e9b152344f"
+    },
+    {
+      "kind": "tokenizer",
+      "repo_id": "kyutai/pocket-tts-without-voice-cloning",
+      "filename": "languages/english/tokenizer.json",
+      "revision": "00eac05ed3d16bdc3f6b5d598874019c34a89214",
+      "size_bytes": 245020,
+      "sha256": "f498428e1eafee50492f7be13dc9bfafcfc12e508cd0eb1b01c92ecd5d8c6687"
+    },
+    {
+      "kind": "anna",
+      "repo_id": "kyutai/pocket-tts-without-voice-cloning",
+      "filename": "languages/english/embeddings/anna.safetensors",
+      "revision": "4e1e0a3e611c51c0b4ed8174fc10f32a54644303",
+      "size_bytes": 7817016,
+      "sha256": "80b3c36dc29aa1acd09ed522099142c5236789c8c5e87b2a30523175772a531c"
+    },
+    {
+      "kind": "marius",
+      "repo_id": "kyutai/pocket-tts-without-voice-cloning",
+      "filename": "languages/english/embeddings/marius.safetensors",
+      "revision": "4e1e0a3e611c51c0b4ed8174fc10f32a54644303",
+      "size_bytes": 6195000,
+      "sha256": "b05946f39371f8853902b0486231f2d401c8a9570da9978329120d4ecfd009e9"
+    },
+    {
+      "kind": "alba",
+      "repo_id": "kyutai/pocket-tts-without-voice-cloning",
+      "filename": "languages/english/embeddings/alba.safetensors",
+      "revision": "4e1e0a3e611c51c0b4ed8174fc10f32a54644303",
+      "size_bytes": 6195000,
+      "sha256": "d291428b416d6c36a1de7835e51dbe1e334b75e5af512bb18dd23a1047fe8f3b"
+    },
+    {
+      "kind": "fantine",
+      "repo_id": "kyutai/pocket-tts-without-voice-cloning",
+      "filename": "languages/english/embeddings/fantine.safetensors",
+      "revision": "4e1e0a3e611c51c0b4ed8174fc10f32a54644303",
+      "size_bytes": 6539064,
+      "sha256": "8b6a1c253d39c701e7b70e349796d10b4ce6f35bc58254f0e0caa572f1d41464"
+    }
+  ]
+}

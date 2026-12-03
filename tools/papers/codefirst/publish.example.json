@@ -1,0 +1,10 @@
+{
+  "owner": "alxdofficial",
+  "repo": "alxdofficial.github.io",
+  "branch": "main",
+  "site": "https://alxdofficial.github.io",
+  "drive_folder": "REPLACE_WITH_APPROVED_DRIVE_FOLDER_ID",
+  "remote_writes_enabled": false,
+  "publisher_code_pinned": false,
+  "credential_files": {"mode": "dot-owner", "publisher_uid": null, "allow_same_owner_access": false}
+}

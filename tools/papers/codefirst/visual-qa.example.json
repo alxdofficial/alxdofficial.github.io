@@ -1,0 +1,9 @@
+{
+  "status": "pending",
+  "media_sha256": "REPLACE_WITH_EXACT_MP4_SHA256",
+  "phone": {"status": "pending"},
+  "desktop": {"status": "pending"},
+  "science": {"status": "pending"},
+  "rights_and_credits": {"status": "pending"},
+  "evidence_reference": "Private reference, not a public catalog field"
+}

@@ -1,0 +1,8 @@
+{
+  "daily_max": 4,
+  "lanes": {"embodied-ai": 2, "llm-memory-or-continual-learning": 1, "trending": 1},
+  "cross_lane_duplicates": false,
+  "fill_weak_slots": false,
+  "execution": "native Dot on its cloud computer",
+  "production_enabled": false
+}

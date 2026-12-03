@@ -10,7 +10,7 @@ Read [THUMBNAILS.md](THUMBNAILS.md) and inspect its approved examples before eve
 
 ## Resumable publication
 
-Use [QUEUE.md](QUEUE.md) for per-episode checkpoints, retries, interrupted uploads, and exact live-version verification. This supplements the existing generator and scheduled worker; it does not create another schedule or accept credentials. Never publish the private queue database or evidence.
+Start with the [code-first operating runbook](codefirst/RUNBOOK.md) for publication, retries, and exact live verification. [QUEUE.md](QUEUE.md) documents the old connector workflow for reconciliation only. Do not restart it or publish the private queue database or evidence. The manual commands below remain useful for local checks.
 
 ## Add a daily episode
 

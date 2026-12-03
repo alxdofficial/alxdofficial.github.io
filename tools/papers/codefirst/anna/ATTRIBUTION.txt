@@ -1,0 +1,21 @@
+This bundle uses Kyutai Pocket TTS 3.3.0 (MIT-licensed software):
+https://github.com/kyutai-labs/pocket-tts
+https://pypi.org/project/pocket-tts/3.3.0/
+
+Model: Kyutai Pocket TTS, public preset-only English checkpoint, CC BY 4.0.
+https://huggingface.co/kyutai/pocket-tts-without-voice-cloning
+https://creativecommons.org/licenses/by/4.0/
+The model weights are not modified. The config selects Kyutai's public preset-only weights directly.
+
+Anna preset: based on p228 from CSTR VCTK Corpus version 0.92, by Junichi Yamagishi,
+Christophe Veaux, and Kirsten MacDonald (2019), University of Edinburgh, Centre for
+Speech Technology Research. CC BY 4.0. DOI: https://doi.org/10.7488/ds/2645
+Kyutai's enhanced source clip:
+https://huggingface.co/kyutai/tts-voices/blob/main/vctk/p228_023_enhanced.wav
+License description: https://huggingface.co/kyutai/tts-voices
+The supplied example is new synthetic speech, not the original recording; it was
+converted to PCM and MP3. No pitch shifting was applied.
+
+Include these credits, source links and license link with delivered videos/audio
+(e.g. description or accompanying credits file). Do not imply endorsement by the
+voice contributor or researchers. This is an implementation record, not legal advice.

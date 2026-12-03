@@ -4,7 +4,7 @@ Read [AGENTS.md](../../AGENTS.md), [THUMBNAILS.md](THUMBNAILS.md) and the [catal
 
 ## 1. Select and archive evidence
 
-- Future nine-paper mix: **2 own-research/memory papers**, **2–3 health/medical-AI papers**, and **4–5 free-choice papers** chosen for verified trending/popular attention, broad influence, or novel reusable techniques worth learning. Own-research topics include continual/lifelong learning, memory, reinforcement learning, bio-inspired computing, streaming/multimodal sensing, world models and representations. Do not force a disease quota or pad weak selections; disclose fewer verified papers when necessary. This change is prospective and does not reclassify already-produced batches.
+- Future daily mix (four maximum): **2 embodied AI**, **1 LLM memory or continual learning**, and **1 trending paper from any area**. Count each work once, avoid padding, and do not reclassify old episodes. See [code-first runner](codefirst/README.md).
 - Prefer genuinely recent reusable papers. Verify paper/version dates and preprint versus peer-reviewed status from primary sources; timestamp actual attention signals and distinguish popularity from scientific quality. Use available research services and primary-source fallback honestly; disclose coverage gaps.
 - Read accessible full text, methods, results, repository and supplements. Mark abstract-only limitations. Verify reuse rights and source provenance. Do not bypass paywalls.
 - Deduplicate arXiv ID/DOI/version against the canonical archive ledger and previous episodes. First file the legally accessible PDF and bibliographic record, or record the exact save/access blocker. Preserve existing archive edits.
@@ -36,7 +36,7 @@ Generate sections, measure actual durations, then retime subtitles/visualization
 
 ## 5. Publish immediately after readiness
 
-First reconcile the private [publication queue](QUEUE.md). Enqueue each QA-passed episode as soon as its outputs are ready. Claim one step, perform it with the existing authorized tools, and persist the verified receipt. Keep other episodes moving when one has a technical failure. Do not turn an unanswered routine status update into an approval requirement; actual denied actions and uncertain effects need the handling in QUEUE.md.
+After Alex resumes production, use the direct-API [code-first runner](codefirst/README.md). Reconcile the old private queue before migrating any unfinished episode. One coordinator publishes; worker jobs must not receive publisher secrets. Do not resume the old connector-driven schedule.
 
 Use the existing catalog workflow, not a parallel website or new layout. Prefer a meaningful original-figure-focused frame from the finished video as thumbnail. If needed, use the documented editorial compositor, explicitly identifying the adaptation. Retain credits and source-figure link on the watch page.
 

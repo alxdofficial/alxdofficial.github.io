@@ -1,0 +1,23 @@
+{
+  "title": "Exact scientific title",
+  "shortTitle": "Short editorial label",
+  "briefingDate": "2026-12-03",
+  "sourceUrl": "https://arxiv.org/abs/0000.00000v1",
+  "sourceLabel": "arXiv preprint",
+  "sourceStatus": "preprint",
+  "rightsNote": "Describe provenance and rights; original explanatory graphic only.",
+  "firstSubmitted": "2026-12-01",
+  "thumbnailSegment": 1,
+  "segments": [
+    {
+      "sectionTitle": "The problem",
+      "spoken_text": "Write clear narration based on the verified source.",
+      "takeaway": "One plain sentence.",
+      "figure": {
+        "path": "/absolute/private/job/original-figure.png",
+        "label": "Original explanatory graphic",
+        "credit": "Original graphic. Identify the relevant source and section."
+      }
+    }
+  ]
+}

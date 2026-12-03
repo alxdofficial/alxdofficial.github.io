@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "briefing_date": "2026-12-03",
+  "known_works": [],
+  "episodes": [
+    {
+      "lane": "embodied-ai",
+      "storyboard": "example-episode/episode.json",
+      "metadata": "example-episode/catalog.json",
+      "aliases": []
+    }
+  ]
+}

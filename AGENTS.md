@@ -5,7 +5,7 @@ This public repository is the durable instruction hub for the Paper Channel. Rea
 1. [Research and video checklist](tools/papers/PRODUCTION.md).
 2. [Approved visual contract and concrete examples](tools/papers/THUMBNAILS.md). Actually inspect the referenced image assets, not just this prose.
 3. [Catalog and publication workflow](tools/papers/README.md), including required metadata and exact commands.
-4. [Resumable publication queue](tools/papers/QUEUE.md). Reconcile unfinished episodes before starting another batch; keep its state private.
+4. [Start-to-finish operating runbook](tools/papers/codefirst/RUNBOOK.md) and [setup reference](tools/papers/codefirst/README.md). The old [publication queue](tools/papers/QUEUE.md) is historical state until reconciled; do not replay it.
 
 ## Non-negotiable continuity
 
@@ -13,7 +13,7 @@ Use the existing charcoal/cream/teal editorial design, Playfair Display titles a
 
 ## Research and video
 
-For future nine-paper batches: **2 own-research/memory papers, 2–3 health/medical-AI papers, and 4–5 free-choice papers** selected for verified attention, influence, or novel reusable techniques worth learning. Do not reinterpret already-produced batches. Keep evidence quality above quotas; disclose a verified shortfall rather than padding.
+For future daily batches: **2 embodied AI, 1 LLM memory or continual learning, and 1 trending paper from any area**. Maximum four unique works. Do not reclassify older batches or pad weak slots. Production remains paused until Alex explicitly resumes it.
 
 Verify primary full text, methods/results and metadata; deduplicate by paper ID/DOI/version against the canonical archive and prior catalog. Separate author claims, independent verification, speculation and clinical readiness. Write the evidence-checked script before storyboard, synthesize the approved Pocket TTS Anna voice, measure each section, and time visuals/subtitles to that actual audio. Explain actors, inputs, targets and changed parameters before jargon. Use original technical figures when permitted and readable; label adaptations and preserve source credits.
 
