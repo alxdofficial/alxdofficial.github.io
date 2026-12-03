@@ -2641,6 +2641,36 @@
       "thumbnail_path": "assets/fast-jepa.jpg",
       "thumbnail_style": "editorial-frame-v1",
       "public_txt_id": "1bCmsKFe7BT9B1sFWLoug2bqkNNXUklTR"
+    },
+    {
+      "id": "agent-memory-dose",
+      "short_title": "Agent Memory Dose",
+      "title": "How Much Should an Agent Remember? Deployment Lessons from Self-Distilled Memory for LLM Agents",
+      "headline": "More stored experience isn't always better",
+      "description": "AppWorld experiments compare how much prior experience agents retain and what that does to task completion.",
+      "takeaway": "Treat memory size as a deployment setting to measure, not a quantity to maximize.",
+      "caveat": "Results are from AppWorld and depend on the model; the best smaller memory size was selected on the test split.",
+      "tags": [
+        "LLM agents",
+        "memory",
+        "continual learning"
+      ],
+      "playlists": [
+        "research"
+      ],
+      "published": "2026-11-22",
+      "paper_date": "2026-11-19",
+      "publication_status": "preprint",
+      "venue": "arXiv",
+      "paper_version": "v1",
+      "paper_url": "https://arxiv.org/abs/2611.26361v1",
+      "verified_source_url": "https://arxiv.org/abs/2611.26361v1",
+      "duration_seconds": 178,
+      "video_id": "1AbfEgZTLBfSHbNC1ioadc5FbuFCNm6F2",
+      "transcript_path": "agent-memory-dose/transcript.txt",
+      "thumbnail_path": "assets/agent-memory-dose.jpg",
+      "thumbnail_style": "editorial-frame-v1",
+      "public_txt_id": "1Wh-jmI7Ykl8FMgPzGGwqDsCGZEHe3jcA"
     }
   ]
 }

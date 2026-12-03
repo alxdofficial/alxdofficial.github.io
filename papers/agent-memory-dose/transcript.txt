@@ -1,0 +1,37 @@
+How Much Should an Agent Remember? Deployment Lessons from Self-Distilled Memory for LLM Agents
+
+1. The recurring mistake
+A tool-using assistant might know how to call a service and still stop after one page of results, or pick the wrong contact. Those are mistakes about how to do a job, not just gaps in what the model knows. This study asks how to turn past runs into useful instructions, then asks a harder deployment question. How many of those instructions should the agent actually read?
+
+2. Why not just save the logs?
+Saving everything makes the notes hard to search. Say five runs all discover the same way to fetch another page. If those notes fill the next retrieval, there may be no space left for a rule about checking the contact. But one tidy checklist can throw away useful exceptions. The system keeps a store of distinct guidelines, then makes a separate decision about how much of it to show the agent.
+
+3. How lessons become guidelines
+On training and development tasks, the agent runs in a simulated collection of apps. The benchmark records whether the job actually succeeded. The same language model that ran the task writes one to three proposed lessons from each trace, including successful traces. Related notes are grouped and merged only when they tell the agent to do the same thing. The guidelines keep evidence of their sources and a count of how many lessons support them. Uncovered lessons are carried through instead of being dropped.
+
+4. What the reader gets
+At inference there is no model-weight update. The agent can receive the whole library, or a core of frequently supported rules plus a few chosen for similarity to the current task. To check whether either approach helps, the authors use App World. It scores tool-using tasks in simulated services. A task completes only if all its checks pass. The normal test split contains one hundred sixty eight tasks.
+
+5. When more helped
+On that normal split, Deep Seek version three point two completes seventy nine point eight percent of tasks without memory, and eighty nine point three percent with all one hundred ninety one of its guidelines. That is a nine point five percentage point gain. Its scenario score, where every task variant has to pass, rises by sixteen point one points. The authors caution that adjacent values in the memory sweep are much closer than those endpoints.
+
+6. When a smaller set helped
+For the lower baseline model, g p t o s s one hundred twenty B, task completion goes from thirty nine point nine percent to fifty one point two with all its guidelines, and fifty five point four with about twenty nine selected. The subset mean comes from two runs, and the tuning comparison used the test split. Do not read it as a universal best size. The practical lesson: sweep how much memory the same agent reads on a separate validation set, and verify the rules themselves. In this study even frequently repeated advice sometimes made the agent worse.
+
+Credits and disclosure (not spoken narration)
+arXiv:2611.26361v1
+https://arxiv.org/abs/2611.26361v1
+preprint
+Original explanatory diagrams and a labeled chart from numerical facts reported in Figure 1 and Table 2. No original paper artwork reproduced: arXiv lists CC BY 4.0 while the PDF carries an AAAI all-rights-reserved footer. No external demo footage.
+First submitted: 2026-11-19
+Overview · explanatory diagram · K. R. Jayaram, Vatche Isahagian, Aswath Vaithinathan Aravindan, Vinod Muthusamy, Punleuk Oum, Gaodan Fang, Michal Ulewicz, Gegi Thomas, and Evelyn Duesterwald. How Much Should an Agent Remember? Deployment Lessons from Self-Distilled Memory for LLM Agents | https://arxiv.org/abs/2611.26361v1. Overview · explanatory diagram; original layout, not a reproduced source panel.
+Prior approaches · explanatory diagram · K. R. Jayaram, Vatche Isahagian, Aswath Vaithinathan Aravindan, Vinod Muthusamy, Punleuk Oum, Gaodan Fang, Michal Ulewicz, Gegi Thomas, and Evelyn Duesterwald. How Much Should an Agent Remember? Deployment Lessons from Self-Distilled Memory for LLM Agents | https://arxiv.org/abs/2611.26361v1. Prior approaches · explanatory diagram; original layout, not a reproduced source panel.
+Method · explanatory diagram · K. R. Jayaram, Vatche Isahagian, Aswath Vaithinathan Aravindan, Vinod Muthusamy, Punleuk Oum, Gaodan Fang, Michal Ulewicz, Gegi Thomas, and Evelyn Duesterwald. How Much Should an Agent Remember? Deployment Lessons from Self-Distilled Memory for LLM Agents | https://arxiv.org/abs/2611.26361v1. Method · explanatory diagram; original layout, not a reproduced source panel.
+Evaluation · explanatory diagram · K. R. Jayaram, Vatche Isahagian, Aswath Vaithinathan Aravindan, Vinod Muthusamy, Punleuk Oum, Gaodan Fang, Michal Ulewicz, Gegi Thomas, and Evelyn Duesterwald. How Much Should an Agent Remember? Deployment Lessons from Self-Distilled Memory for LLM Agents | https://arxiv.org/abs/2611.26361v1. Evaluation · explanatory diagram; original layout, not a reproduced source panel.
+Table 2 · numerical data chart · K. R. Jayaram, Vatche Isahagian, Aswath Vaithinathan Aravindan, Vinod Muthusamy, Punleuk Oum, Gaodan Fang, Michal Ulewicz, Gegi Thomas, and Evelyn Duesterwald. How Much Should an Agent Remember? Deployment Lessons from Self-Distilled Memory for LLM Agents | https://arxiv.org/abs/2611.26361v1. Table 2 · numerical data chart; original layout, not a reproduced source panel.
+Figure 1 and Table 2 · numerical chart · K. R. Jayaram, Vatche Isahagian, Aswath Vaithinathan Aravindan, Vinod Muthusamy, Punleuk Oum, Gaodan Fang, Michal Ulewicz, Gegi Thomas, and Evelyn Duesterwald. How Much Should an Agent Remember? Deployment Lessons from Self-Distilled Memory for LLM Agents | https://arxiv.org/abs/2611.26361v1. Figure 1 and Table 2 · numerical chart; original layout, not a reproduced source panel.
+
+Speech was generated locally with the public synthetic Anna preset using Kyutai Pocket TTS 3.3.0 (MIT): https://github.com/kyutai-labs/pocket-tts . No voice cloning or pitch shifting was used. Final video audio is AAC.
+The unmodified public English preset model is licensed CC BY 4.0: https://huggingface.co/kyutai/pocket-tts-without-voice-cloning .
+Anna derives from speaker p228 of CSTR VCTK Corpus 0.92, Junichi Yamagishi, Christophe Veaux and Kirsten MacDonald (2019), University of Edinburgh CSTR, CC BY 4.0: https://doi.org/10.7488/ds/2645 . Preset audio: https://huggingface.co/kyutai/tts-voices/blob/main/vctk/p228_023_enhanced.wav .
+No endorsement by the paper authors, voice contributor, or software authors is implied. Figure and software licenses apply to their respective components; no license for the entire video is asserted.
