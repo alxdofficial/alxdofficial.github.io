@@ -13,5 +13,8 @@
   "papers/assets/fonts/PlayfairDisplay-OFL.txt",
   "papers/assets/fonts/PlayfairDisplay.ttf",
   "papers/preview/index.html",
-  "papers/assets/preview.js"
+  "papers/assets/preview.js",
+  "agentic/index.html",
+  "agentic/privacy/index.html",
+  "agentic/style.css"
 ]
