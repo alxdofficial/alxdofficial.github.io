@@ -1,7 +1,7 @@
 {
   "title": "Paper Channel",
   "url": "https://alxdofficial.github.io/papers/",
-  "updated": "2026-11-05",
+  "updated": "2026-11-22",
   "playlists": [
     {
       "id": "research",
@@ -20,6 +20,43 @@
     }
   ],
   "episodes": [
+    {
+      "id": "fast-jepa",
+      "short_title": "Fast-JEPA",
+      "title": "Fast-JEPA: Advancing the Success-Latency Frontier for Latent World Models",
+      "headline": "Predict useful endpoints without committing to a full rollout",
+      "description": "Fast-JEPA compares candidate actions in latent space without requiring a full rollout for every candidate. The reported gains are from four simulated manipulation tasks.",
+      "takeaway": "Use intermediate forecasts to propose actions, then compare candidates with direct terminal predictions.",
+      "caveat": "Reported planning speed is not end-to-end robot latency.",
+      "tags": [
+        "embodied AI",
+        "world models",
+        "robot planning"
+      ],
+      "playlists": [
+        "research"
+      ],
+      "published": "2026-11-22",
+      "paper_date": "2026-11-19",
+      "publication_status": "preprint",
+      "venue": "arXiv",
+      "paper_version": "v1",
+      "paper_url": "https://arxiv.org/abs/2611.25927v1",
+      "verified_source_url": "https://arxiv.org/abs/2611.25927v1",
+      "duration_seconds": 187,
+      "video_id": "1F7ObHWbIP6ZZhlIHxSQIMevojpePOz28",
+      "transcript_path": "fast-jepa/transcript.txt",
+      "thumbnail_path": "assets/fast-jepa.jpg",
+      "thumbnail_style": "editorial-frame-v1",
+      "public_txt_id": "1bCmsKFe7BT9B1sFWLoug2bqkNNXUklTR",
+      "url": "https://alxdofficial.github.io/papers/fast-jepa/",
+      "thumbnail_url": "https://alxdofficial.github.io/papers/assets/fast-jepa.jpg",
+      "transcript_url": "https://alxdofficial.github.io/papers/fast-jepa/transcript.txt",
+      "video_url": "https://drive.google.com/file/d/1F7ObHWbIP6ZZhlIHxSQIMevojpePOz28/view",
+      "embed_url": "https://drive.google.com/file/d/1F7ObHWbIP6ZZhlIHxSQIMevojpePOz28/preview",
+      "download_url": "https://drive.google.com/uc?export=download&id=1F7ObHWbIP6ZZhlIHxSQIMevojpePOz28",
+      "transcript": "Fast-JEPA: Advancing the Success-Latency Frontier for Latent World Models\n\n1. The planning bottleneck\nPicture a robot trying to reach a doorway that is sliding sideways. Before it moves, it could use a learned simulator to compare several routes. But if that simulator predicts each step from the previous predicted step, every route needs a chain of predictions. The delay matters because the doorway can move while the robot is deciding. This paper asks where those intermediate predictions actually earn their cost.\n\n2. Two different planning jobs\nA world model predicts what will happen if certain actions are taken. Here it predicts compact descriptions of images, not full rendered videos. One approach is to predict every step of every candidate. Another is to have a learned policy propose a plan without a wide search. This paper combines an informed proposal with a small search, and uses the world model differently for the two jobs.\n\n3. Build one goal-directed plan\nThe method encodes the current image and the goal image as vectors. A learned action proposer generates the first chunk of actions. The world model looks at the actual starting image representation and that chunk to predict where it would end. The proposer uses that prediction to pick the next chunk. The next outcome is predicted from the same observed start and both chunks together, not by feeding a predicted state back into the world model. This builds an informed starting plan.\n\n4. Score candidates by their endpoints\nNow that the proposal is complete, the planner samples alternatives around it. For each complete sequence it predicts just the end representation, directly from the observed start and all of the actions. Those predictions can be evaluated in batches, and the planner prefers the endpoint closest to the goal representation. It keeps the original proposal eligible, so refinement cannot worsen the model’s predicted goal score. Predicted score is not a guarantee of actual success.\n\n5. Measured speed and success\nAcross four simulated tasks, the authors report ninety six point five percent success at ten point eight eight milliseconds of planning, versus ninety five point five eight percent and twenty six point one nine milliseconds for the local INTACT comparison. That is about two point four times faster planning, measured on a warmed workstation graphics card, not the time a robot takes to finish the task. In their simulated changing conditions and deadline tests, average success also improved over INTACT.\n\n6. What to test elsewhere\nIn a separate matched ablation, total planning took twenty point five four milliseconds with recursive scoring and ten point seven eight with direct endpoint scoring, at similar success. Removing the informed proposal hurt much more than removing refinement. The useful takeaway is to test which predictions affect decisions before spending compute on all of them. Endpoint scoring makes sense for these simulated goal-reaching tasks. For a real system, you would also have to test path constraints, collision risk, hardware timing, and what happens when observations arrive late.\n\nCredits and disclosure (not spoken narration)\narXiv:2611.25927v1\nhttps://arxiv.org/abs/2611.25927v1\npreprint\nOriginal explanatory diagrams and a labeled chart from numerical facts reported in Table 1. No original figure or external demo footage reproduced: arXiv lists a nonexclusive distribution license, not a public figure-reuse license.\nFirst submitted: 2026-11-19\nOverview · explanatory diagram · Yao Zhang, Bin Yu, Shijie Lian, Haishan Liu, Changti Wu, Yu Wu, and Kai Chen. Fast-JEPA: Advancing the Success-Latency Frontier for Latent World Models | https://arxiv.org/abs/2611.25927v1. Overview · explanatory diagram; original layout, not a reproduced source panel.\nPrior approaches · explanatory diagram · Yao Zhang, Bin Yu, Shijie Lian, Haishan Liu, Changti Wu, Yu Wu, and Kai Chen. Fast-JEPA: Advancing the Success-Latency Frontier for Latent World Models | https://arxiv.org/abs/2611.25927v1. Prior approaches · explanatory diagram; original layout, not a reproduced source panel.\nMethod §§3.2–3.3 · explanatory diagram · Yao Zhang, Bin Yu, Shijie Lian, Haishan Liu, Changti Wu, Yu Wu, and Kai Chen. Fast-JEPA: Advancing the Success-Latency Frontier for Latent World Models | https://arxiv.org/abs/2611.25927v1. Method §§3.2–3.3 · explanatory diagram; original layout, not a reproduced source panel.\nMethod §3.4 · explanatory diagram · Yao Zhang, Bin Yu, Shijie Lian, Haishan Liu, Changti Wu, Yu Wu, and Kai Chen. Fast-JEPA: Advancing the Success-Latency Frontier for Latent World Models | https://arxiv.org/abs/2611.25927v1. Method §3.4 · explanatory diagram; original layout, not a reproduced source panel.\nTable 1 · numerical data chart · Yao Zhang, Bin Yu, Shijie Lian, Haishan Liu, Changti Wu, Yu Wu, and Kai Chen. Fast-JEPA: Advancing the Success-Latency Frontier for Latent World Models | https://arxiv.org/abs/2611.25927v1. Table 1 · numerical data chart; original layout, not a reproduced source panel.\nTables 4–5 · ablation summary redraw · Yao Zhang, Bin Yu, Shijie Lian, Haishan Liu, Changti Wu, Yu Wu, and Kai Chen. Fast-JEPA: Advancing the Success-Latency Frontier for Latent World Models | https://arxiv.org/abs/2611.25927v1. Tables 4–5 · ablation summary redraw; original layout, not a reproduced source panel.\n\nSpeech was generated locally with the public synthetic Anna preset using Kyutai Pocket TTS 3.3.0 (MIT): https://github.com/kyutai-labs/pocket-tts . No voice cloning or pitch shifting was used. Final video audio is AAC.\nThe unmodified public English preset model is licensed CC BY 4.0: https://huggingface.co/kyutai/pocket-tts-without-voice-cloning .\nAnna derives from speaker p228 of CSTR VCTK Corpus 0.92, Junichi Yamagishi, Christophe Veaux and Kirsten MacDonald (2019), University of Edinburgh CSTR, CC BY 4.0: https://doi.org/10.7488/ds/2645 . Preset audio: https://huggingface.co/kyutai/tts-voices/blob/main/vctk/p228_023_enhanced.wav .\nNo endorsement by the paper authors, voice contributor, or software authors is implied. Figure and software licenses apply to their respective components; no license for the entire video is asserted.\n"
+    },
     {
       "id": "2026-11-05-filter",
       "short_title": "Explicit-state memory",
